@@ -1,2 +1,2 @@
 def main() -> None:
-    print("Hello from langchain!")
+    print("Hello from learning!")

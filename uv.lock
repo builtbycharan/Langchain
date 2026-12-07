@@ -837,6 +837,7 @@ dependencies = [
     { name = "langchain-google-genai" },
     { name = "langchain-groq" },
     { name = "langchain-openai" },
+    { name = "langgraph" },
     { name = "python-dotenv" },
 ]
 
@@ -848,6 +849,7 @@ requires-dist = [
     { name = "langchain-google-genai", specifier = ">=4.5.4" },
     { name = "langchain-groq", specifier = ">=1.2.1" },
     { name = "langchain-openai", specifier = ">=1.8.7" },
+    { name = "langgraph", specifier = ">=1.2.25" },
     { name = "python-dotenv", specifier = ">=1.2.4" },
 ]
 

@@ -14,11 +14,12 @@ dependencies = [
     "langchain-google-genai>=4.5.4",
     "langchain-groq>=1.2.1",
     "langchain-openai>=1.8.7",
+    "langgraph>=1.2.25",
     "python-dotenv>=1.2.4",
 ]
 
 [project.scripts]
-langchain = "langchain:main"
+learning = "learning:main"
 
 [build-system]
 requires = ["uv_build>=0.13.12,<0.14.0"]
